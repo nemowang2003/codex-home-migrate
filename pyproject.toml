@@ -1,0 +1,16 @@
+[project]
+name = "codex-home-migrate"
+version = "0.1.0"
+description = "Move an inactive Codex home while preserving session paths"
+requires-python = ">=3.14,<3.15"
+dependencies = []
+
+[project.scripts]
+codex-home-migrate = "codex_home_migrate:main"
+
+[dependency-groups]
+build = ["uv_build>=0.13.5,<0.14"]
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14"]
+build-backend = "uv_build"
